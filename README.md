@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I’m Yu XiaoTing
 
-<!--
-**xiaotingggg/xiaotingggg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a creative individual with a background in interactive media, game design, 
+video production, and human-centred design. I’m passionate about creating 
+intuitive, inclusive digital experiences through research-driven design and 
+prototyping.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Education
+- **BSc in Interactive Media & Game Development**  
+  Singapore Institute of Technology × DigiPen Institute of Technology
+- **Diploma in Chinese Media & Communication**  
+  Ngee Ann Polytechnic
+
+---
+
+## 🧠 Interests
+- UX / UI Design
+- Game & Interactive Experience Design
+- Digital Health & Wellness
+- Human-centred Design
+
+---
+
+## 🛠 Tools & Skills
+**Design:** Figma, Axure, Miro  
+**Engines:** Unity, Unreal Engine  
+**Programming:** C#, C/C++  
+**Media:** Adobe Photoshop, Illustrator, After Effects, Premiere Pro, InDesign  
+
+---
+
+## 🔗 Links
+- 🌐 Portfolio: https://yuxiaoting7501.wixsite.com/yuxiaoting  
+- 💼 LinkedIn: https://www.linkedin.com/in/yuxiaoting/
