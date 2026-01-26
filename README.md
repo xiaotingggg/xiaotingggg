@@ -25,7 +25,7 @@ prototyping.
 
 ## 🛠 Tools & Skills
 **Design:** Figma, Axure, Miro  
-**Engines:** Unity, Unreal Engine  
+**Engines & Tools:** Unity, Unreal Engine, Visual Studio, Github  
 **Programming:** C#, C/C++  
 **Media:** Adobe Photoshop, Illustrator, After Effects, Premiere Pro, InDesign  
 
